@@ -1,0 +1,9 @@
+__pycache__/
+.venv/
+.env
+*.pdf
+*.zip
+*.sql
+*.key
+*.pkl
+*.bin
